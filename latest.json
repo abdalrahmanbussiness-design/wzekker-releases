@@ -1,8 +1,8 @@
 {
-  "versionCode": 32,
-  "versionName": "3.11",
+  "versionCode": 33,
+  "versionName": "3.12",
   "date": "2026-12-19",
-  "apk": "https://github.com/abdalrahmanbussiness-design/wzekker-releases/releases/download/v3.11/wzekker-3.11.apk",
-  "sha256": "a61d86bc8a8151cb94eede0ecf6bbd2555a3398d23439972f33b73d923f0aae9",
-  "notes": "المعوذات اتنضفت خالص: كل سورة ذكر لوحدها بنص نضيف من غير علامات النسخة ولا الأقواس ولا عبارة بعد كل صلاة أو ثلاث مرات اللازقة في آخر الآية — العدد بقى على كل سورة زي ما الكتاب بيقول، والأعداد زي ما هي."
+  "apk": "https://github.com/abdalrahmanbussiness-design/wzekker-releases/releases/download/v3.12/wzekker-3.12.apk",
+  "sha256": "9d9e99278423a3c83ec7d42fda56e5c8cfd3a3333a60643bd5499180ce0125e5",
+  "notes": "أوقات الأذكار بقت مربوطة بمواقيت الصلاة: أذكار الصباح من الفجر للشروق، والمساء من العصر للمغرب، وتشوف فاضل كام أو يبدأ بعد كام وعلى الساعة كام. وفيه سجل بيوريك آخر أسبوعين كل يوم خلصت فيهم كام. وتنبيه بداية الوقت اختياري ومطفي. وجملة التهنئة بقت بخط أميري أكبر."
 }
