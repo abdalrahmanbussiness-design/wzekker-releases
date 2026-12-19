@@ -1,8 +1,8 @@
 {
-  "versionCode": 10,
-  "versionName": "1.9",
+  "versionCode": 11,
+  "versionName": "2.0",
   "date": "2026-12-19",
-  "apk": "https://github.com/abdalrahmanbussiness-design/wzekker-releases/releases/download/v1.9/wzekker-1.9.apk",
-  "sha256": "ae197e9d317831463b7b914e4d6ccc5f6b6898f003f87c8f1afec095322371c2",
-  "notes": "إصلاح تقليب الصفحات بالسحب: السحب بقى بيقلب الصفحة من أي حتة فى الصفحة، والصفحة الجديدة بتفضل مكانها. السبب كان تجهيز الصفحة اللى بعدها كان بيفشل فالسحب كان بيرجع مكانه. دلوقتي كل فك الترميز على خيط واحد، والتقليب بيتم لو سحبت ربع الصفحة أو بسرعة."
+  "apk": "https://github.com/abdalrahmanbussiness-design/wzekker-releases/releases/download/v2.0/wzekker-2.0.apk",
+  "sha256": "2f7e5add22b05d1d6e1783d97b8a679838022440ed47e74049f4fb987b88682c",
+  "notes": "متابعة الصلوات بقت تسجل مكان كل صلاة: في المسجد أو جماعة أو لوحدي في البيت، بضغطة على الصلاة وضغطة على المكان. وفي ملخص لآخر ٣٠ يوم لكل صلاة ولكل نوع، ونقط الودجت بتتلون بشكل مختلف لما تكون في المسجد. وكمان شاشة اتجاه القبلة من مدينتك."
 }
