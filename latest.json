@@ -1,8 +1,8 @@
 {
-  "versionCode": 33,
-  "versionName": "3.12",
+  "versionCode": 34,
+  "versionName": "3.13",
   "date": "2026-12-19",
-  "apk": "https://github.com/abdalrahmanbussiness-design/wzekker-releases/releases/download/v3.12/wzekker-3.12.apk",
-  "sha256": "9d9e99278423a3c83ec7d42fda56e5c8cfd3a3333a60643bd5499180ce0125e5",
-  "notes": "أوقات الأذكار بقت مربوطة بمواقيت الصلاة: أذكار الصباح من الفجر للشروق، والمساء من العصر للمغرب، وتشوف فاضل كام أو يبدأ بعد كام وعلى الساعة كام. وفيه سجل بيوريك آخر أسبوعين كل يوم خلصت فيهم كام. وتنبيه بداية الوقت اختياري ومطفي. وجملة التهنئة بقت بخط أميري أكبر."
+  "apk": "https://github.com/abdalrahmanbussiness-design/wzekker-releases/releases/download/v3.13/wzekker-3.13.apk",
+  "sha256": "13f7cb38ef2d67da1075b6f6d13c6c30982064692d1cc61fa2e231baba4e5fce",
+  "notes": "الودجت اتصلح من أصله: التطبيق بيرسم شكل الودجت بنفسه بخط عربي حقيقي وبيسلّمه للشاشة كصورة واحدة، فمبقاش فيه أي خط أو مورد خاص بيتحمّل جوه لانشر الموبايل — وده كان سبب Can't load widget. والأربع مقاسات موجودين في قائمة الودجت."
 }
