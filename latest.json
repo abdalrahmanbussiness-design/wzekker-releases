@@ -1,8 +1,8 @@
 {
-  "versionCode": 28,
-  "versionName": "3.7",
+  "versionCode": 29,
+  "versionName": "3.8",
   "date": "2026-12-19",
-  "apk": "https://github.com/abdalrahmanbussiness-design/wzekker-releases/releases/download/v3.7/wzekker-3.7.apk",
-  "sha256": "d3a90a87e0443d6a745e5f8bab68aae447bad65c3b43479a9e9281d87f43a4f8",
-  "notes": "عداد التسبيح بقى بجلسات: كل جلسة بتخلص عند هدفها وبتتسجل، والإجمالي بيكمل على طول ومش بيترجع صفر. تختار طول الجلسة ١٠ أو ٣٣ أو ١٠٠ أو رقم مخصص، وكل ذكر بيفتكر اختيارك. وفيه أذكار إضافية كل واحدة بعدادها وإجماليها، وتقدر تضيف ذكرك بنفسك، وتشوف آخر الجلسات والنهاردة كام."
+  "apk": "https://github.com/abdalrahmanbussiness-design/wzekker-releases/releases/download/v3.8/wzekker-3.8.apk",
+  "sha256": "32d2cb83dcb21682eca15a01e78f8c45e66d09c4d49bfad37720970681654db7",
+  "notes": "التاريخ الهجري رجع في الشاشة الرئيسية، ومصدره بقى نفس حساب التاريخ اللي العدادات بتستعمله، فالتاريخ اللي تشوفه واليوم اللي بيتحسب عليه الذكر مستحيل يختلفوا. ومن غير إنترنت."
 }
