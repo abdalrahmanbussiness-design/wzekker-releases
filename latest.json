@@ -1,8 +1,8 @@
 {
-  "versionCode": 30,
-  "versionName": "3.9",
+  "versionCode": 31,
+  "versionName": "3.10",
   "date": "2026-12-19",
-  "apk": "https://github.com/abdalrahmanbussiness-design/wzekker-releases/releases/download/v3.9/wzekker-3.9.apk",
-  "sha256": "402f055b5ed8b34e3ab738e3cef887c7f40b873eff0c385b5a681d1359b01dd9",
-  "notes": "الأذكار بقت نص نضيف من غير علامات النسخة (أ/ب) ولا الأقواس، وسور المعوذات الثلاثة اتفصلت كل سورة بذكر لوحدها بعدادها. والعدد زي ما هو."
+  "apk": "https://github.com/abdalrahmanbussiness-design/wzekker-releases/releases/download/v3.10/wzekker-3.10.apk",
+  "sha256": "38fa9431cae022128fff34b649c09695fd2a0e7f3ac8216e619ff48ffc887414",
+  "notes": "تصحيح المعوذات: كل سورة بقت ذكر لوحدها بنص نضيف من غير علامات النسخة ولا الأقواس، ومن غير عبارة بعد كل صلاة أو ثلاث مرات اللي كانت لازقة في آخر الآية — العدد بقى على كل سورة زي ما الكتاب بيقول. والأعداد زي ما هي."
 }
