@@ -1,8 +1,8 @@
 {
-  "versionCode": 14,
-  "versionName": "2.3",
+  "versionCode": 15,
+  "versionName": "2.4",
   "date": "2026-12-19",
-  "apk": "https://github.com/abdalrahmanbussiness-design/wzekker-releases/releases/download/v2.3/wzekker-2.3.apk",
-  "sha256": "f5ee374f5edbbad1daca5e0d17d46ec64e9d178d6dc77d15310bce80b027fb5c",
-  "notes": "إصلاح ودجت ٤×٢: عمود الأوقات بقى ليه حافة ومقاس كافى فالأوقات كاملة ومش متقطوعة، والعمود الأيمن للصلاة الجاية بعرض ثابت وفاصل بينه وبين قائمة الصلوات. وكمان إعدادات لكل ودجت لوحده: الخلفية معتمة أو نصف شفافة أو شفافة بمقدار، واسم المدينة والنقط."
+  "apk": "https://github.com/abdalrahmanbussiness-design/wzekker-releases/releases/download/v2.4/wzekker-2.4.apk",
+  "sha256": "909e71fbb421fdb35fca6e4c677fed1bf05dfec796a84d8fc0731dd8e096c946",
+  "notes": "ودجت ٤×٢ متصلح: الأوقات كاملة على الشمال بعمود بعرض كافى وحافة، والصلاة الجاية على اليمين بعرض ثابت وفاصل. وإعدادات لكل ودجت لوحده: خلفية معتمة أو نصف شفافة أو شفافة بمقدار، واسم المدينة والنقط."
 }
