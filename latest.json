@@ -1,8 +1,8 @@
 {
-  "versionCode": 29,
-  "versionName": "3.8",
+  "versionCode": 30,
+  "versionName": "3.9",
   "date": "2026-12-19",
-  "apk": "https://github.com/abdalrahmanbussiness-design/wzekker-releases/releases/download/v3.8/wzekker-3.8.apk",
-  "sha256": "32d2cb83dcb21682eca15a01e78f8c45e66d09c4d49bfad37720970681654db7",
-  "notes": "التاريخ الهجري رجع في الشاشة الرئيسية، ومصدره بقى نفس حساب التاريخ اللي العدادات بتستعمله، فالتاريخ اللي تشوفه واليوم اللي بيتحسب عليه الذكر مستحيل يختلفوا. ومن غير إنترنت."
+  "apk": "https://github.com/abdalrahmanbussiness-design/wzekker-releases/releases/download/v3.9/wzekker-3.9.apk",
+  "sha256": "402f055b5ed8b34e3ab738e3cef887c7f40b873eff0c385b5a681d1359b01dd9",
+  "notes": "الأذكار بقت نص نضيف من غير علامات النسخة (أ/ب) ولا الأقواس، وسور المعوذات الثلاثة اتفصلت كل سورة بذكر لوحدها بعدادها. والعدد زي ما هو."
 }
