@@ -1,8 +1,8 @@
 {
-  "versionCode": 34,
-  "versionName": "3.13",
+  "versionCode": 35,
+  "versionName": "3.14",
   "date": "2026-12-19",
-  "apk": "https://github.com/abdalrahmanbussiness-design/wzekker-releases/releases/download/v3.13/wzekker-3.13.apk",
-  "sha256": "13f7cb38ef2d67da1075b6f6d13c6c30982064692d1cc61fa2e231baba4e5fce",
-  "notes": "الودجت اتصلح من أصله: التطبيق بيرسم شكل الودجت بنفسه بخط عربي حقيقي وبيسلّمه للشاشة كصورة واحدة، فمبقاش فيه أي خط أو مورد خاص بيتحمّل جوه لانشر الموبايل — وده كان سبب Can't load widget. والأربع مقاسات موجودين في قائمة الودجت."
+  "apk": "https://github.com/abdalrahmanbussiness-design/wzekker-releases/releases/download/v3.14/wzekker-3.14.apk",
+  "sha256": "11d838e29ac8a576d30d255497c3623ac9e13d968923cca2b57ff7366343352b",
+  "notes": "الودجت بأربع مقاسات كل واحد متقاس على مقاسه: 2×1 الاسم والوقت الباقي، 4×1 الاسم والوقت الباقي والصلوات على سطرين، 4×2 الخمس صلوات، 2×2 الاسم والوقت والباقي. وكل ودجت التطبيق بيرسمه بنفسه بخط عربي وبيسلّمه للشاشة صورة واحدة، فمفيش خط أو مورد بيتحمّل جوه لانشر الموبايل."
 }
