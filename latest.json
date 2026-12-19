@@ -1,8 +1,8 @@
 {
-  "versionCode": 22,
-  "versionName": "3.1",
+  "versionCode": 23,
+  "versionName": "3.2",
   "date": "2026-12-19",
-  "apk": "https://github.com/abdalrahmanbussiness-design/wzekker-releases/releases/download/v3.1/wzekker-3.1.apk",
-  "sha256": "35914f733c41fa5cd6ca8a5c89417c6dcac6339b89beb1c8c19b963ab47d333e",
-  "notes": "أرقام صفحات حصن المسلم بقت على الأذكار اللي اتأكدت منها بالعين: ٦٦–٧٣ (صفحات ٤٦–٥١) و٧٥–٧٦ (٥٤–٥٥)، وبضغطة على رقم الصفحة بيفتح الكتاب على الصفحة دي. الباقي لسه من غير صفحة وبيتقول صريح."
+  "apk": "https://github.com/abdalrahmanbussiness-design/wzekker-releases/releases/download/v3.2/wzekker-3.2.apk",
+  "sha256": "04cfa090ba247050fc28d31ef14ab9a7212732f61e18deed72db347b9e1c2efc",
+  "notes": "كل أذكار الصلاة والصباح والمساء بقت مربوطة بصفحتها في حصن المسلم بعد ما راجعت الصفحات واحدة واحدة على المسح الضوئي: ٦٦–٧٣ في ٤٦–٥١ و٧٥–٩٨ في ٥٤–٦٨. وبضغطة على رقم الصفحة بيفتح الكتاب عليها."
 }
