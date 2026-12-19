@@ -1,8 +1,8 @@
 {
-  "versionCode": 15,
-  "versionName": "2.4",
+  "versionCode": 16,
+  "versionName": "2.5",
   "date": "2026-12-19",
-  "apk": "https://github.com/abdalrahmanbussiness-design/wzekker-releases/releases/download/v2.4/wzekker-2.4.apk",
-  "sha256": "909e71fbb421fdb35fca6e4c677fed1bf05dfec796a84d8fc0731dd8e096c946",
-  "notes": "ودجت ٤×٢ متصلح: الأوقات كاملة على الشمال بعمود بعرض كافى وحافة، والصلاة الجاية على اليمين بعرض ثابت وفاصل. وإعدادات لكل ودجت لوحده: خلفية معتمة أو نصف شفافة أو شفافة بمقدار، واسم المدينة والنقط."
+  "apk": "https://github.com/abdalrahmanbussiness-design/wzekker-releases/releases/download/v2.5/wzekker-2.5.apk",
+  "sha256": "636b864e24ff0c102dce4f78bcd5e8a79fe4e8ebcc029f668e0dfdf6d87aa390",
+  "notes": "شاشة معاينة الودجت من الإعدادات: بتعرض الودجت الحقيقي، من نفس ملفات التصميم، بكل مقاس (٢×١ و٤×١ و٤×٢ و٢×٢) وبكل ثيم، قبل ما تختار."
 }
