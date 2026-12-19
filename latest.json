@@ -1,8 +1,8 @@
 {
-  "versionCode": 36,
-  "versionName": "3.15",
-  "date": "2026-12-19",
-  "apk": "https://github.com/abdalrahmanbussiness-design/wzekker-releases/releases/download/v3.15/wzekker-3.15.apk",
-  "sha256": "813b11d9a015ea44a48629eb7aec391c1d2c123a97794412072180646511a1e6",
-  "notes": "زراير التقليب تحت بقت مرسومة بالكود مش حروف: الحرف ‹ كان بيتقلب شكله في العربي فكان بيبان عكس اللي بيعمله. دلوقتي سهم الشمال بيرجع للي قبلها وسهم اليمين بيودي للي بعدها، زي السحب بالظبط."
+  "versionCode": 37,
+  "versionName": "3.16",
+  "date": "2026-12-20",
+  "apk": "https://github.com/abdalrahmanbussiness-design/wzekker-releases/releases/download/v3.16/wzekker-3.16.apk",
+  "sha256": "cc6a15151957c7990b66f526566529c054045dc54e853797ecc55ae4087b8ffa",
+  "notes": "ودجت جديدة: أوجه الذكر والآية والتسبيح والدعاء، ثيمات للودجت منفصلة عن التطبيق، مقاس 4×3، وعدّاد الأذكار بالضغط"
 }
