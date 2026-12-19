@@ -1,8 +1,8 @@
 {
-  "versionCode": 13,
-  "versionName": "2.2",
+  "versionCode": 14,
+  "versionName": "2.3",
   "date": "2026-12-19",
-  "apk": "https://github.com/abdalrahmanbussiness-design/wzekker-releases/releases/download/v2.2/wzekker-2.2.apk",
-  "sha256": "caa28d4566d6232eace4c0cd0634b14d13ddeacb85b4c4eb465d39e4aa67e372",
-  "notes": "الودجت بقت أربع مقاسات: ٢×١ و٤×١ و٤×٢ و٢×٢، كل مقاس بتصميمه مش ممدود، وكلها بتتبع الثيم والخطوط العربية. وفى ٤×٢ الصلوات الخمس والجاية مميزة والعد التنازلى والمدينة ونقط المتابعة لو مشغلها."
+  "apk": "https://github.com/abdalrahmanbussiness-design/wzekker-releases/releases/download/v2.3/wzekker-2.3.apk",
+  "sha256": "f5ee374f5edbbad1daca5e0d17d46ec64e9d178d6dc77d15310bce80b027fb5c",
+  "notes": "إصلاح ودجت ٤×٢: عمود الأوقات بقى ليه حافة ومقاس كافى فالأوقات كاملة ومش متقطوعة، والعمود الأيمن للصلاة الجاية بعرض ثابت وفاصل بينه وبين قائمة الصلوات. وكمان إعدادات لكل ودجت لوحده: الخلفية معتمة أو نصف شفافة أو شفافة بمقدار، واسم المدينة والنقط."
 }
