@@ -1,8 +1,8 @@
 {
-  "versionCode": 16,
-  "versionName": "2.5",
+  "versionCode": 17,
+  "versionName": "2.6",
   "date": "2026-12-19",
-  "apk": "https://github.com/abdalrahmanbussiness-design/wzekker-releases/releases/download/v2.5/wzekker-2.5.apk",
-  "sha256": "636b864e24ff0c102dce4f78bcd5e8a79fe4e8ebcc029f668e0dfdf6d87aa390",
-  "notes": "شاشة معاينة الودجت من الإعدادات: بتعرض الودجت الحقيقي، من نفس ملفات التصميم، بكل مقاس (٢×١ و٤×١ و٤×٢ و٢×٢) وبكل ثيم، قبل ما تختار."
+  "apk": "https://github.com/abdalrahmanbussiness-design/wzekker-releases/releases/download/v2.6/wzekker-2.6.apk",
+  "sha256": "20c6273d15d4df1a6a5130529e9bf82d6b77dc8b78fcb0696b8759fc2ad8bdc5",
+  "notes": "خلفية الودجت بقت فعلاً بتتطبق لكل ودجت لوحده: معتمة أو نصف شفافة أو شفافة، مع حد أدنى للتعتيم عشان الكلام يفضل مقروء. واسم المدينة والنقط بقت لكل ودجت لوحده كمان."
 }
