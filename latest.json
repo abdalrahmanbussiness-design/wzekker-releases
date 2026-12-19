@@ -1,8 +1,8 @@
 {
-  "versionCode": 27,
-  "versionName": "3.6",
+  "versionCode": 28,
+  "versionName": "3.7",
   "date": "2026-12-19",
-  "apk": "https://github.com/abdalrahmanbussiness-design/wzekker-releases/releases/download/v3.6/wzekker-3.6.apk",
-  "sha256": "f4aee7fb35407faa4fc847bd9615b0f8ff9fba5c56a96e58f038cd70ee427d7c",
-  "notes": "اتجاه التقليب زي ما اتأكد: السحب لليمين = الصفحة اللي بعدها، والسحب لليسار = اللي قبلها، والسهم اليمين بيعمل نفس حاجة السحب لليمين. والتعليق اتصلح: الصفحة بتستقر على الصفحة اللي جاهزة على طول بدل ما تستنى الرسم، والتجهيز المسبق مبقاش يزاحم الصفحة اللي بتتعرض."
+  "apk": "https://github.com/abdalrahmanbussiness-design/wzekker-releases/releases/download/v3.7/wzekker-3.7.apk",
+  "sha256": "d3a90a87e0443d6a745e5f8bab68aae447bad65c3b43479a9e9281d87f43a4f8",
+  "notes": "عداد التسبيح بقى بجلسات: كل جلسة بتخلص عند هدفها وبتتسجل، والإجمالي بيكمل على طول ومش بيترجع صفر. تختار طول الجلسة ١٠ أو ٣٣ أو ١٠٠ أو رقم مخصص، وكل ذكر بيفتكر اختيارك. وفيه أذكار إضافية كل واحدة بعدادها وإجماليها، وتقدر تضيف ذكرك بنفسك، وتشوف آخر الجلسات والنهاردة كام."
 }
