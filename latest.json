@@ -1,8 +1,8 @@
 {
-  "versionCode": 5,
-  "versionName": "1.4",
+  "versionCode": 6,
+  "versionName": "1.5",
   "date": "2026-12-19",
-  "apk": "https://github.com/abdalrahmanbussiness-design/wzekker-releases/releases/download/v1.4/wzekker-1.4.apk",
-  "sha256": "98c7d5347fbc186403456ff1ec2b20eae44e9c8d19088ce5c52b9920fa80f290",
-  "notes": "التحديث بقى بيقرا آخر إصدار من GitHub API مباشرة بدل الرابط المخزّن، فالإصدار الجديد يظهر فى نفس اللحظة. ومعاه النسخة الاحتياطية والاسترجاع."
+  "apk": "https://github.com/abdalrahmanbussiness-design/wzekker-releases/releases/download/v1.5/wzekker-1.5.apk",
+  "sha256": "694f4aadee3d50e4490f19e17145cf7c6fef7e612272e8debbf7cd23d3dd3c8d",
+  "notes": "قارئ الكتب بقى فيه تكبير بإصبعين وضغطة مزدوجة، وضع ليلى، إضاءة، شريط صفحات، وانتقال لصفحة. وبيحفظ آخر صفحة وعلامة لكل كتاب. وإعدادات التطبيق بقت أيقونة واحدة فى رأس الصفحة. وتذكير سورة الكهف يوم الجمعة."
 }
