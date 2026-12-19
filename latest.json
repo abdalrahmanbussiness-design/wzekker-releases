@@ -1,8 +1,8 @@
 {
-  "versionCode": 23,
-  "versionName": "3.2",
+  "versionCode": 24,
+  "versionName": "3.3",
   "date": "2026-12-19",
-  "apk": "https://github.com/abdalrahmanbussiness-design/wzekker-releases/releases/download/v3.2/wzekker-3.2.apk",
-  "sha256": "04cfa090ba247050fc28d31ef14ab9a7212732f61e18deed72db347b9e1c2efc",
-  "notes": "كل أذكار الصلاة والصباح والمساء بقت مربوطة بصفحتها في حصن المسلم بعد ما راجعت الصفحات واحدة واحدة على المسح الضوئي: ٦٦–٧٣ في ٤٦–٥١ و٧٥–٩٨ في ٥٤–٦٨. وبضغطة على رقم الصفحة بيفتح الكتاب عليها."
+  "apk": "https://github.com/abdalrahmanbussiness-design/wzekker-releases/releases/download/v3.3/wzekker-3.3.apk",
+  "sha256": "d3e56f3c63094b071ca6973cfe702d2a5033644aa210cc0e25e3065441a7112c",
+  "notes": "اتجاه التقليب في القارئ بقى واحد: السحب لليسار بيقلّب للصفحة اللي بعدها زي السهم الشمال، والسحب لليمين بيرجع للي قبلها، والصفحة بتتحرك مع صباعك في نفس الاتجاه. ولو إنت على أول صفحة أو آخر صفحة الصفحة بترجع مكانها."
 }
