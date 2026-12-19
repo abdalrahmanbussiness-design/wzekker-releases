@@ -1,8 +1,8 @@
 {
-  "versionCode": 11,
-  "versionName": "2.0",
+  "versionCode": 12,
+  "versionName": "2.1",
   "date": "2026-12-19",
-  "apk": "https://github.com/abdalrahmanbussiness-design/wzekker-releases/releases/download/v2.0/wzekker-2.0.apk",
-  "sha256": "2f7e5add22b05d1d6e1783d97b8a679838022440ed47e74049f4fb987b88682c",
-  "notes": "متابعة الصلوات بقت تسجل مكان كل صلاة: في المسجد أو جماعة أو لوحدي في البيت، بضغطة على الصلاة وضغطة على المكان. وفي ملخص لآخر ٣٠ يوم لكل صلاة ولكل نوع، ونقط الودجت بتتلون بشكل مختلف لما تكون في المسجد. وكمان شاشة اتجاه القبلة من مدينتك."
+  "apk": "https://github.com/abdalrahmanbussiness-design/wzekker-releases/releases/download/v2.1/wzekker-2.1.apk",
+  "sha256": "ad1b0bc01284b310d7b831e3c2ed1996b9673296b606bf7d038a5c4e495e1add",
+  "notes": "إصلاح تجميد القارئ: السبب كان صفحات بتتجهز في الخلفية بتبلع الطابور فتوقف عرض الصفحة، وكان ممكن تظهر صفحة قديمة. دلوقتي العرض بياخد الأولوية والصفحة القديمة بتترمي، والصفحة بتتقص على مقاس الشاشة بالظبط، وأي خطأ بيتسجل ويظهر من الإعدادات ← سجل الأخطاء."
 }
