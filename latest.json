@@ -1,8 +1,8 @@
 {
-  "versionCode": 2,
-  "versionName": "1.1",
+  "versionCode": 3,
+  "versionName": "1.2",
   "date": "2026-12-19",
   "apk": "https://raw.githubusercontent.com/abdalrahmanbussiness-design/wzekker-releases/main/wzekker.apk",
-  "sha256": "6a253017b4c67d845bcbc5120012ca5ccdabfeefab6bb65a5ea290d13a241a5a",
-  "notes": "النسخة الأولى الكاملة: الكتب الثلاثة، القرآن باستيراد مرة واحدة، الخطوط العربية، ١٦ ثيم، كل محافظات مصر، وإعدادات لكل ميزة."
+  "sha256": "12b15df2fcf8bf8e47700b688771b8840f49724371aa4b6232727c6fe22d6581",
+  "notes": "١- متابعة الصلوات: تسجيل الخمس، سلسلة الأيام، والفايت، ونقط على الودجت. ٢- المدن المفضلة: لحد ٣ مدن وشريط للتبديل بضغطة. ٣- دقايق الإقامة لكل صلاة. كلهم مقفولين افتراضيًا من الإعدادات."
 }
