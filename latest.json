@@ -1,8 +1,8 @@
 {
-  "versionCode": 7,
-  "versionName": "1.6",
+  "versionCode": 8,
+  "versionName": "1.7",
   "date": "2026-12-19",
-  "apk": "https://github.com/abdalrahmanbussiness-design/wzekker-releases/releases/download/v1.6/wzekker-1.6.apk",
-  "sha256": "2086edcfd35d245723184c980109b1eff40667a029856b53f9bc306a08b5396d",
-  "notes": "شريط تنقل بثلاث أقسام (المواقيت، الكتب، المتابعة) وزرار إعدادات واحد. سورة الكهف بقت جوه التطبيق كصور صفحات من نفس مصحف المدينة، بتقلب فورى وبتفتح من تبويب الكتب وبتحفظ آخر صفحة. وتقويم هجري بأم القرى مع تذكير المناسبات: الأيام البيض ورمضان وعاشوراء وعرفة."
+  "apk": "https://github.com/abdalrahmanbussiness-design/wzekker-releases/releases/download/v1.7/wzekker-1.7.apk",
+  "sha256": "d852ed072b506102973b58e6f6e269519a177b31b9ccdecba87edd7f66bb1e71",
+  "notes": "تقليب الصفحات بالسحب فى القارئ: الصفحة بتتحرك مع صباعك والصفحة اللى بعدها جاهزة قبل ما تسيب، والانتقال بيتم فى ٠.١٩ ثانية. وشيلنا تكرار الثيمات والتحديث والمدينة من تبويب الكتب، كل حاجة بقت فى مكان واحد."
 }
