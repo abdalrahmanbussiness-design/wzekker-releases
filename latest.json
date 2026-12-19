@@ -1,8 +1,8 @@
 {
-  "versionCode": 21,
-  "versionName": "3.0",
+  "versionCode": 22,
+  "versionName": "3.1",
   "date": "2026-12-19",
-  "apk": "https://github.com/abdalrahmanbussiness-design/wzekker-releases/releases/download/v3.0/wzekker-3.0.apk",
-  "sha256": "2dae77e8c129e20433067b120aaff210568e4de811afc0da5c800a924a7f6fd3",
-  "notes": "إصلاح القارئ: تقليب الصفحات بالسحب بقى فى اتجاه القراءة (سحب شمال = الصفحة اللى بعدها، يمين = اللى قبلها)، والسحب والأزرار والسلایدر كلهم على مسار واحد بسيط بخطأ مسجّل بدل ما يقف. ولو صفحة مش قادرة تتعرض بيظهر تنبيه ثابت فيه نوع الخطأ والصفحة والكتاب، والقراءة تفضل شغالة. وفى سجل الأخطاء زرار انسخ."
+  "apk": "https://github.com/abdalrahmanbussiness-design/wzekker-releases/releases/download/v3.1/wzekker-3.1.apk",
+  "sha256": "35914f733c41fa5cd6ca8a5c89417c6dcac6339b89beb1c8c19b963ab47d333e",
+  "notes": "أرقام صفحات حصن المسلم بقت على الأذكار اللي اتأكدت منها بالعين: ٦٦–٧٣ (صفحات ٤٦–٥١) و٧٥–٧٦ (٥٤–٥٥)، وبضغطة على رقم الصفحة بيفتح الكتاب على الصفحة دي. الباقي لسه من غير صفحة وبيتقول صريح."
 }
