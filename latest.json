@@ -1,8 +1,8 @@
 {
-  "versionCode": 6,
-  "versionName": "1.5",
+  "versionCode": 7,
+  "versionName": "1.6",
   "date": "2026-12-19",
-  "apk": "https://github.com/abdalrahmanbussiness-design/wzekker-releases/releases/download/v1.5/wzekker-1.5.apk",
-  "sha256": "694f4aadee3d50e4490f19e17145cf7c6fef7e612272e8debbf7cd23d3dd3c8d",
-  "notes": "قارئ الكتب بقى فيه تكبير بإصبعين وضغطة مزدوجة، وضع ليلى، إضاءة، شريط صفحات، وانتقال لصفحة. وبيحفظ آخر صفحة وعلامة لكل كتاب. وإعدادات التطبيق بقت أيقونة واحدة فى رأس الصفحة. وتذكير سورة الكهف يوم الجمعة."
+  "apk": "https://github.com/abdalrahmanbussiness-design/wzekker-releases/releases/download/v1.6/wzekker-1.6.apk",
+  "sha256": "2086edcfd35d245723184c980109b1eff40667a029856b53f9bc306a08b5396d",
+  "notes": "شريط تنقل بثلاث أقسام (المواقيت، الكتب، المتابعة) وزرار إعدادات واحد. سورة الكهف بقت جوه التطبيق كصور صفحات من نفس مصحف المدينة، بتقلب فورى وبتفتح من تبويب الكتب وبتحفظ آخر صفحة. وتقويم هجري بأم القرى مع تذكير المناسبات: الأيام البيض ورمضان وعاشوراء وعرفة."
 }
