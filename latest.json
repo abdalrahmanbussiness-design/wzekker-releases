@@ -1,8 +1,8 @@
 {
-  "versionCode": 12,
-  "versionName": "2.1",
+  "versionCode": 13,
+  "versionName": "2.2",
   "date": "2026-12-19",
-  "apk": "https://github.com/abdalrahmanbussiness-design/wzekker-releases/releases/download/v2.1/wzekker-2.1.apk",
-  "sha256": "ad1b0bc01284b310d7b831e3c2ed1996b9673296b606bf7d038a5c4e495e1add",
-  "notes": "إصلاح تجميد القارئ: السبب كان صفحات بتتجهز في الخلفية بتبلع الطابور فتوقف عرض الصفحة، وكان ممكن تظهر صفحة قديمة. دلوقتي العرض بياخد الأولوية والصفحة القديمة بتترمي، والصفحة بتتقص على مقاس الشاشة بالظبط، وأي خطأ بيتسجل ويظهر من الإعدادات ← سجل الأخطاء."
+  "apk": "https://github.com/abdalrahmanbussiness-design/wzekker-releases/releases/download/v2.2/wzekker-2.2.apk",
+  "sha256": "caa28d4566d6232eace4c0cd0634b14d13ddeacb85b4c4eb465d39e4aa67e372",
+  "notes": "الودجت بقت أربع مقاسات: ٢×١ و٤×١ و٤×٢ و٢×٢، كل مقاس بتصميمه مش ممدود، وكلها بتتبع الثيم والخطوط العربية. وفى ٤×٢ الصلوات الخمس والجاية مميزة والعد التنازلى والمدينة ونقط المتابعة لو مشغلها."
 }
