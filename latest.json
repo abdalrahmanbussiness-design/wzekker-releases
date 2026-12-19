@@ -1,8 +1,8 @@
 {
-  "versionCode": 18,
-  "versionName": "2.7",
+  "versionCode": 19,
+  "versionName": "2.8",
   "date": "2026-12-19",
-  "apk": "https://github.com/abdalrahmanbussiness-design/wzekker-releases/releases/download/v2.7/wzekker-2.7.apk",
-  "sha256": "a80fdf516a0558aaef724d2b6139a7d885e1f8c2410751b27b55322e3b54f1b0",
-  "notes": "الأذكار: بعد الصلاة مختصرة (البند ٦٦ و٦٩ من حصن المسلم) وكاملة، وأذكار الصباح والمساء، كل ذكر بعداد وهدف تقدر تغيره، وهدف يومي بشريط تقدم، ومفتاح يكمل بعد الهدف. النص من نسخة IslamHouse النصية لنفس الكتاب مش مكتوب بيدي."
+  "apk": "https://github.com/abdalrahmanbussiness-design/wzekker-releases/releases/download/v2.8/wzekker-2.8.apk",
+  "sha256": "9444e3e51d802840a8103257bdaa14fd051ccaa85dd7c9cc4f218c11b5f8b42c",
+  "notes": "تذكيرات الأذكار: تذكير لأذكار الصباح وتذكير لأذكار المساء كل واحد بمفتاحه ووقته، وتذكير بعد كل صلاة بتأخير تختاره (٥ دقايق افتراضي) مع إمكانية تقفيله لصلاة معينة. الإشعار بيفتح العدادات، ومش بييجي لو خلصت عدادات المجموعة، وكلها بتفضل بعد إعادة التشغيل."
 }
