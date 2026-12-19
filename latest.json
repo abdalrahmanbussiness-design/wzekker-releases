@@ -1,8 +1,8 @@
 {
-  "versionCode": 9,
-  "versionName": "1.8",
+  "versionCode": 10,
+  "versionName": "1.9",
   "date": "2026-12-19",
-  "apk": "https://github.com/abdalrahmanbussiness-design/wzekker-releases/releases/download/v1.8/wzekker-1.8.apk",
-  "sha256": "1d35ca8a07cf658f2aa4fbef628188f9319c2209c44f51c6f86651c77ae175e8",
-  "notes": "عداد تسبيح بأربع صيغ وهدف ٣٣/١٠٠/١٠٠٠، وخطة ختمة بتحدد مدة وتقولك كل يوم تقرا من صفحة كام لصفحة كام وتحسب تقدمك من آخر صفحة وقفت عندها."
+  "apk": "https://github.com/abdalrahmanbussiness-design/wzekker-releases/releases/download/v1.9/wzekker-1.9.apk",
+  "sha256": "ae197e9d317831463b7b914e4d6ccc5f6b6898f003f87c8f1afec095322371c2",
+  "notes": "إصلاح تقليب الصفحات بالسحب: السحب بقى بيقلب الصفحة من أي حتة فى الصفحة، والصفحة الجديدة بتفضل مكانها. السبب كان تجهيز الصفحة اللى بعدها كان بيفشل فالسحب كان بيرجع مكانه. دلوقتي كل فك الترميز على خيط واحد، والتقليب بيتم لو سحبت ربع الصفحة أو بسرعة."
 }
