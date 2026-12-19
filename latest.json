@@ -1,8 +1,8 @@
 {
-  "versionCode": 17,
-  "versionName": "2.6",
+  "versionCode": 18,
+  "versionName": "2.7",
   "date": "2026-12-19",
-  "apk": "https://github.com/abdalrahmanbussiness-design/wzekker-releases/releases/download/v2.6/wzekker-2.6.apk",
-  "sha256": "20c6273d15d4df1a6a5130529e9bf82d6b77dc8b78fcb0696b8759fc2ad8bdc5",
-  "notes": "خلفية الودجت بقت فعلاً بتتطبق لكل ودجت لوحده: معتمة أو نصف شفافة أو شفافة، مع حد أدنى للتعتيم عشان الكلام يفضل مقروء. واسم المدينة والنقط بقت لكل ودجت لوحده كمان."
+  "apk": "https://github.com/abdalrahmanbussiness-design/wzekker-releases/releases/download/v2.7/wzekker-2.7.apk",
+  "sha256": "a80fdf516a0558aaef724d2b6139a7d885e1f8c2410751b27b55322e3b54f1b0",
+  "notes": "الأذكار: بعد الصلاة مختصرة (البند ٦٦ و٦٩ من حصن المسلم) وكاملة، وأذكار الصباح والمساء، كل ذكر بعداد وهدف تقدر تغيره، وهدف يومي بشريط تقدم، ومفتاح يكمل بعد الهدف. النص من نسخة IslamHouse النصية لنفس الكتاب مش مكتوب بيدي."
 }
