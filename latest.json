@@ -1,8 +1,8 @@
 {
-  "versionCode": 3,
-  "versionName": "1.2",
+  "versionCode": 4,
+  "versionName": "1.3",
   "date": "2026-12-19",
-  "apk": "https://raw.githubusercontent.com/abdalrahmanbussiness-design/wzekker-releases/main/wzekker.apk",
-  "sha256": "12b15df2fcf8bf8e47700b688771b8840f49724371aa4b6232727c6fe22d6581",
-  "notes": "١- متابعة الصلوات: تسجيل الخمس، سلسلة الأيام، والفايت، ونقط على الودجت. ٢- المدن المفضلة: لحد ٣ مدن وشريط للتبديل بضغطة. ٣- دقايق الإقامة لكل صلاة. كلهم مقفولين افتراضيًا من الإعدادات."
+  "apk": "https://github.com/abdalrahmanbussiness-design/wzekker-releases/releases/download/v1.3/wzekker-1.3.apk",
+  "sha256": "cd91b490f8d1be1346768ab51cdfb4dbf9b6b6391b4192ee8268aa048228e3b2",
+  "notes": "نسخة احتياطية واسترجاع لكل الإعدادات والمفضلة وسجل الصلوات والثيم فى ملف واحد. وتحديث التطبيق بقى بينزّل من ملف الإصدار نفسه عشان مفيش نسخة قديمة متخزنة."
 }
