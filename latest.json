@@ -1,8 +1,8 @@
 {
-  "versionCode": 35,
-  "versionName": "3.14",
+  "versionCode": 36,
+  "versionName": "3.15",
   "date": "2026-12-19",
-  "apk": "https://github.com/abdalrahmanbussiness-design/wzekker-releases/releases/download/v3.14/wzekker-3.14.apk",
-  "sha256": "11d838e29ac8a576d30d255497c3623ac9e13d968923cca2b57ff7366343352b",
-  "notes": "الودجت بأربع مقاسات كل واحد متقاس على مقاسه: 2×1 الاسم والوقت الباقي، 4×1 الاسم والوقت الباقي والصلوات على سطرين، 4×2 الخمس صلوات، 2×2 الاسم والوقت والباقي. وكل ودجت التطبيق بيرسمه بنفسه بخط عربي وبيسلّمه للشاشة صورة واحدة، فمفيش خط أو مورد بيتحمّل جوه لانشر الموبايل."
+  "apk": "https://github.com/abdalrahmanbussiness-design/wzekker-releases/releases/download/v3.15/wzekker-3.15.apk",
+  "sha256": "813b11d9a015ea44a48629eb7aec391c1d2c123a97794412072180646511a1e6",
+  "notes": "زراير التقليب تحت بقت مرسومة بالكود مش حروف: الحرف ‹ كان بيتقلب شكله في العربي فكان بيبان عكس اللي بيعمله. دلوقتي سهم الشمال بيرجع للي قبلها وسهم اليمين بيودي للي بعدها، زي السحب بالظبط."
 }
