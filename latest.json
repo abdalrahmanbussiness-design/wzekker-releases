@@ -1,8 +1,8 @@
 {
-  "versionCode": 46,
-  "versionName": "3.25",
+  "versionCode": 47,
+  "versionName": "3.26",
   "date": "2026-12-20",
-  "apk": "https://github.com/abdalrahmanbussiness-design/wzekker-releases/releases/download/v3.25/wzekker-3.25.apk",
-  "sha256": "41ebf2c1b6be9e093d2a2d601ba48413fc396601bb4aa47a63c6de2646715ec5",
-  "notes": "إصلاح أذكار المساء: الصباح والمساء بقوا بيقروا من نصوصهم الصح من islambook، الصباح ٣٠ ذكر والمساء ٢٩، ومفيش نص مشترك بينهم غير اللي أصله مشترك. وكل مجموعة بتسجل أول ذكر فيها في سجل التطبيق وقت الفتح."
+  "apk": "https://github.com/abdalrahmanbussiness-design/wzekker-releases/releases/download/v3.26/wzekker-3.26.apk",
+  "sha256": "e1b528c4fdb2879b4eeb9b9dd1b93183d8d76353df91a7ed3c1c37ec2762f46b",
+  "notes": "٢٦ قسم أذكار كامل من islambook: ٣١٤ ذكر في ٢٦ قسم، منهم ٢٤ قسم جديد (٢٥٥ ذكر) بنصوصهم وعدد المرات وفضل الذكر لكل واحد فيهم. بدل التابات الأربعة بقى فيه قائمة أقسام فيها ال٢٦ قسم وعدد أذكار كل قسم، وكل قسم له عداده وهدفه لوحده. وفضل الذكر ظاهر تحت كل ذكر زي ما هو في المصدر. وصلحنا كراش في سجل الأذكار."
 }
