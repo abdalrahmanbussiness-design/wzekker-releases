@@ -1,8 +1,8 @@
 {
-  "versionCode": 38,
-  "versionName": "3.17",
+  "versionCode": 39,
+  "versionName": "3.18",
   "date": "2026-12-20",
-  "apk": "https://github.com/abdalrahmanbussiness-design/wzekker-releases/releases/download/v3.17/wzekker-3.17.apk",
-  "sha256": "f1777a21cbafc51c7e7152e0a66bf9c45f9f56a7a57ca9d955f51689e5ebb077",
-  "notes": "إصلاحات: ودجت بمقاس دقيق وحدود مقصوصة، أسهم القارئ، إزالة سطر نهاية وقت الفجر، قائمة المواقيت مش مقطوعة، ساعة واحدة نظيفة، الخط المختار يتطبق في كل الشاشات، شيل زر الكتب العائم"
+  "apk": "https://github.com/abdalrahmanbussiness-design/wzekker-releases/releases/download/v3.18/wzekker-3.18.apk",
+  "sha256": "32ff26552eea47ec1c46be46709b2ec6a40134ea2e8480680dbb66b47b349a9c",
+  "notes": "الودجت: صفوف المواقيت بقت صف واحد لكل صلاة (الاسم والتوقيت على نفس السطر)، البلوك العلوي اسم وتوقيت واحد متناسق مع القائمة، ومقاس 4x2 بقى يعرض الصلاة الجاية ووقتها والعد التنازلي بس بدون قائمة"
 }
