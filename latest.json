@@ -1,8 +1,8 @@
 {
-  "versionCode": 41,
-  "versionName": "3.20",
+  "versionCode": 42,
+  "versionName": "3.21",
   "date": "2026-12-20",
-  "apk": "https://github.com/abdalrahmanbussiness-design/wzekker-releases/releases/download/v3.20/wzekker-3.20.apk",
-  "sha256": "3b141934d341e138e039fbd8862a3d670a6f502b2d15961fb483d2722e774761",
-  "notes": "إصلاح ودجت ٤×١: الصلاة الجاية ووقتها والعد التنازلي بقوا في عمود لوحدهم والقايمة في عمود تاني، فمفيش أي تراكب بين النصوص على أي مقاس. وكل النصوص بقت بتترسم على بكسل صحيح عشان النقطتين في الوقت متبقاش نقطة واحدة."
+  "apk": "https://github.com/abdalrahmanbussiness-design/wzekker-releases/releases/download/v3.21/wzekker-3.21.apk",
+  "sha256": "be036c5bac1f8c4d8f8b3e63014ba8181fbdf97639cc17ca46086f840ca9fa7a",
+  "notes": "إصلاح تنبيه الفجر: المنبهات بقت دقيقة (USE_EXACT_ALARM)، والمنبه اللي يوصل متأخر بيتنبه بدل ما يتشال، ومنع التكرار. وفي خيارات المواقيت: سطر بيوري حالة الإشعارات والمنبهات، وزر تجربة إشعار، واختصارات لإعدادات المنبهات الدقيقة واستثناء البطارية."
 }
