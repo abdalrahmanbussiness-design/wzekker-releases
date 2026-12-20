@@ -1,8 +1,8 @@
 {
-  "versionCode": 40,
-  "versionName": "3.19",
+  "versionCode": 41,
+  "versionName": "3.20",
   "date": "2026-12-20",
-  "apk": "https://github.com/abdalrahmanbussiness-design/wzekker-releases/releases/download/v3.19/wzekker-3.19.apk",
-  "sha256": "d6e184ebb8983bfa2acfc2d02bbdce0709ec15b134734e3e605f00412440d40e",
-  "notes": "إصلاح الودجت: كل مقاس بيتظبط على قدّه ومفيش نص بيتقص أو بيخرج بره الكارت، وكل الأرقام بقت لاتينية زي شاشة المواقيت. الأربعة مقاسات بقوا من تخطيط واحد: الصغير فيه الصلاة الجاية ووقتها والعد التنازلي، والكبير فيه نفسهم مع قايمة الصلوات الخمسة مترتبة صفوف."
+  "apk": "https://github.com/abdalrahmanbussiness-design/wzekker-releases/releases/download/v3.20/wzekker-3.20.apk",
+  "sha256": "3b141934d341e138e039fbd8862a3d670a6f502b2d15961fb483d2722e774761",
+  "notes": "إصلاح ودجت ٤×١: الصلاة الجاية ووقتها والعد التنازلي بقوا في عمود لوحدهم والقايمة في عمود تاني، فمفيش أي تراكب بين النصوص على أي مقاس. وكل النصوص بقت بتترسم على بكسل صحيح عشان النقطتين في الوقت متبقاش نقطة واحدة."
 }
