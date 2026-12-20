@@ -1,8 +1,8 @@
 {
-  "versionCode": 39,
-  "versionName": "3.18",
+  "versionCode": 40,
+  "versionName": "3.19",
   "date": "2026-12-20",
-  "apk": "https://github.com/abdalrahmanbussiness-design/wzekker-releases/releases/download/v3.18/wzekker-3.18.apk",
-  "sha256": "32ff26552eea47ec1c46be46709b2ec6a40134ea2e8480680dbb66b47b349a9c",
-  "notes": "الودجت: صفوف المواقيت بقت صف واحد لكل صلاة (الاسم والتوقيت على نفس السطر)، البلوك العلوي اسم وتوقيت واحد متناسق مع القائمة، ومقاس 4x2 بقى يعرض الصلاة الجاية ووقتها والعد التنازلي بس بدون قائمة"
+  "apk": "https://github.com/abdalrahmanbussiness-design/wzekker-releases/releases/download/v3.19/wzekker-3.19.apk",
+  "sha256": "d6e184ebb8983bfa2acfc2d02bbdce0709ec15b134734e3e605f00412440d40e",
+  "notes": "إصلاح الودجت: كل مقاس بيتظبط على قدّه ومفيش نص بيتقص أو بيخرج بره الكارت، وكل الأرقام بقت لاتينية زي شاشة المواقيت. الأربعة مقاسات بقوا من تخطيط واحد: الصغير فيه الصلاة الجاية ووقتها والعد التنازلي، والكبير فيه نفسهم مع قايمة الصلوات الخمسة مترتبة صفوف."
 }
