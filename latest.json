@@ -1,8 +1,8 @@
 {
-  "versionCode": 37,
-  "versionName": "3.16",
+  "versionCode": 38,
+  "versionName": "3.17",
   "date": "2026-12-20",
-  "apk": "https://github.com/abdalrahmanbussiness-design/wzekker-releases/releases/download/v3.16/wzekker-3.16.apk",
-  "sha256": "cc6a15151957c7990b66f526566529c054045dc54e853797ecc55ae4087b8ffa",
-  "notes": "ودجت جديدة: أوجه الذكر والآية والتسبيح والدعاء، ثيمات للودجت منفصلة عن التطبيق، مقاس 4×3، وعدّاد الأذكار بالضغط"
+  "apk": "https://github.com/abdalrahmanbussiness-design/wzekker-releases/releases/download/v3.17/wzekker-3.17.apk",
+  "sha256": "f1777a21cbafc51c7e7152e0a66bf9c45f9f56a7a57ca9d955f51689e5ebb077",
+  "notes": "إصلاحات: ودجت بمقاس دقيق وحدود مقصوصة، أسهم القارئ، إزالة سطر نهاية وقت الفجر، قائمة المواقيت مش مقطوعة، ساعة واحدة نظيفة، الخط المختار يتطبق في كل الشاشات، شيل زر الكتب العائم"
 }
