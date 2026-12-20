@@ -1,8 +1,8 @@
 {
-  "versionCode": 45,
-  "versionName": "3.24",
+  "versionCode": 46,
+  "versionName": "3.25",
   "date": "2026-12-20",
-  "apk": "https://github.com/abdalrahmanbussiness-design/wzekker-releases/releases/download/v3.24/wzekker-3.24.apk",
-  "sha256": "c3d01caaf889eaf418e1daaa477b32e4a4d9cc945bf1bf726b64d3a28a5b9896",
-  "notes": "القبلة من غير بوصلة: رقم الاتجاه والمسافة، رسم تخطيطي فيه الشمال وخط للكعبة، واتجاه الشمس دلوقتي عشان يحدد الشمال، وشاشة بديلة تلقائي لو الجهاز مفيهوش ماجنيتوميتر. وفصلنا عدادات الأذكار: الصباح لوحده والمساء لوحده، وكل مجموعة بتبدأ من أول ذكر، وتنبيه المساء بقى بيقرا مجموعة المساء."
+  "apk": "https://github.com/abdalrahmanbussiness-design/wzekker-releases/releases/download/v3.25/wzekker-3.25.apk",
+  "sha256": "41ebf2c1b6be9e093d2a2d601ba48413fc396601bb4aa47a63c6de2646715ec5",
+  "notes": "إصلاح أذكار المساء: الصباح والمساء بقوا بيقروا من نصوصهم الصح من islambook، الصباح ٣٠ ذكر والمساء ٢٩، ومفيش نص مشترك بينهم غير اللي أصله مشترك. وكل مجموعة بتسجل أول ذكر فيها في سجل التطبيق وقت الفتح."
 }
