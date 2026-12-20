@@ -1,8 +1,8 @@
 {
-  "versionCode": 42,
-  "versionName": "3.21",
+  "versionCode": 43,
+  "versionName": "3.22",
   "date": "2026-12-20",
-  "apk": "https://github.com/abdalrahmanbussiness-design/wzekker-releases/releases/download/v3.21/wzekker-3.21.apk",
-  "sha256": "be036c5bac1f8c4d8f8b3e63014ba8181fbdf97639cc17ca46086f840ca9fa7a",
-  "notes": "إصلاح تنبيه الفجر: المنبهات بقت دقيقة (USE_EXACT_ALARM)، والمنبه اللي يوصل متأخر بيتنبه بدل ما يتشال، ومنع التكرار. وفي خيارات المواقيت: سطر بيوري حالة الإشعارات والمنبهات، وزر تجربة إشعار، واختصارات لإعدادات المنبهات الدقيقة واستثناء البطارية."
+  "apk": "https://github.com/abdalrahmanbussiness-design/wzekker-releases/releases/download/v3.22/wzekker-3.22.apk",
+  "sha256": "2dd2948528542e7d086b1194fa9b9fc059a2c58d28679755a6e6b92130aa3d30",
+  "notes": "إصلاح لون زر الحفظ في الإعدادات: بقى بياخد لون الثيم بدل ما يكون تركواز ثابت، وزودنا نفس الإصلاح على لون المدينة والتاريخ الهجري."
 }
